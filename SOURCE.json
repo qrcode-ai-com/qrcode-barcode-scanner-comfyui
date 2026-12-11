@@ -2,25 +2,25 @@
   "schema": "qrscan-comfyui-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "4df1e02be7b05699cf0347379016b54e3f9fbb96"
+    "revision": "46408245629ee0c911d5f07d7dd7a81889d5ed1e"
   },
   "satellite": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui",
   "files": {
     ".comfyignore": "d571f4af47dca7c18cd52df1214042f6daee2471a0617acf2c43521dea931258",
-    ".github/workflows/publish.yml": "37e8172f047cf874bf6e3b58c57576fe2e136da972da463cc68cac75e937784d",
-    ".github/workflows/tests.yml": "70569a81e55ad5dbecef22e62afa6c1af71fe4605d866c282c0d30eceb3d20a8",
+    ".github/workflows/publish.yml": "d609c44560e500fb36740611efe283761b5e478371ea6980728e4305c55109ad",
+    ".github/workflows/tests.yml": "7f6a26f4cf17f9cd55c1b563254ebc084ab532da38fa64b20fc98cc0dffa03db",
     ".gitignore": "2099adc7181aa4fdc5b7d708714eb20e71c7aa1b910829d34bd35350f185f087",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "c41f69db277d8caa1b9ded37f0ae14367745eeda80abd0ba2c1a31460fa5c1e4",
+    "README.md": "7c93e033c670cb2a467c45893ce321ce99f5299c194608c9dd3c900d5f013903",
     "__init__.py": "86d14984de959cddcb23d7fc20bdec070fcfe64e2713cd352a3463011eb63c18",
-    "pyproject.toml": "b8d61eb7f579fbd953502d93b69b118f365f0fcb5d6e2140f87686559572e275",
+    "pyproject.toml": "1768ee066a1ea255ef506334426e4bc3573058bec222feb9df5b1833aca3646b",
     "qrscan_node.py": "571ab4befa2b5742aacc66f6c30deefe1739468f9fc180c433c5eef590d1566f",
-    "requirements.txt": "ebef80b7a1266c45a3c395131f2a2059fea4d43d22a95bf36cbe6d2b00135033",
+    "requirements.txt": "1f53403eaea19178a8facc606a7da515042544f2d26da9389ded5271a641c818",
     "tests/conftest.py": "ff226ccf3b1c6e6a6ef8a2a52126426dc499b59b089733b1799180c2bac97309",
     "tests/fixtures/clean/gen_v5_q.png": "1dc399cad19623a145b20251cf1c0da42ea4f54fd79871a4dd796c9554822dd6",
     "tests/fixtures/symbology/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
     "tests/requirements.txt": "fc61536c2a8ee8224561ec0f6fb8acd2fad48512ce1c7334f1fb6c2ca03b9561",
-    "tests/test_node.py": "154f55018cd40126a3cabcc1bd227153e86821b5e119fbed8fe01190c3e5433d",
+    "tests/test_node.py": "dd6e23fcf715939b7f33208683c1e807a9bff17863b3ded426e1e6ec18f52f07",
     "workflows/scan-mixed-fixture.json": "0a340c1a6e6e792c9c1b64a490644de6c05d273d214128ba941cc424888ae8dc"
   }
 }
