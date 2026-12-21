@@ -2,7 +2,7 @@
   "schema": "qrscan-comfyui-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "46408245629ee0c911d5f07d7dd7a81889d5ed1e"
+    "revision": "dd0d00f8513377e2393e6a98c5f80abea4ec0437"
   },
   "satellite": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui",
   "files": {
@@ -11,9 +11,10 @@
     ".github/workflows/tests.yml": "7f6a26f4cf17f9cd55c1b563254ebc084ab532da38fa64b20fc98cc0dffa03db",
     ".gitignore": "2099adc7181aa4fdc5b7d708714eb20e71c7aa1b910829d34bd35350f185f087",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "7c93e033c670cb2a467c45893ce321ce99f5299c194608c9dd3c900d5f013903",
-    "__init__.py": "86d14984de959cddcb23d7fc20bdec070fcfe64e2713cd352a3463011eb63c18",
-    "pyproject.toml": "1768ee066a1ea255ef506334426e4bc3573058bec222feb9df5b1833aca3646b",
+    "README.md": "a580622b8f407d092a2d576a0f63fa51636907c13e35f6748d27ea86cd40b8a8",
+    "__init__.py": "b62ba5a44845d590099b6724819b8c8306143cfeff3f27c687344ad019fcfbb5",
+    "example_workflows/verify-a-product-label.json": "ef58977084a723967e4406707022235619d3acd58e8b46b37ffc1cb7ec73521d",
+    "pyproject.toml": "6781768ff2fbc972d5d84f3d3d65ccb91643f2fdb74cc4c48f9d6d2b9f1bafbc",
     "qrscan_node.py": "571ab4befa2b5742aacc66f6c30deefe1739468f9fc180c433c5eef590d1566f",
     "requirements.txt": "1f53403eaea19178a8facc606a7da515042544f2d26da9389ded5271a641c818",
     "tests/conftest.py": "ff226ccf3b1c6e6a6ef8a2a52126426dc499b59b089733b1799180c2bac97309",
@@ -21,6 +22,7 @@
     "tests/fixtures/symbology/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
     "tests/requirements.txt": "fc61536c2a8ee8224561ec0f6fb8acd2fad48512ce1c7334f1fb6c2ca03b9561",
     "tests/test_node.py": "dd6e23fcf715939b7f33208683c1e807a9bff17863b3ded426e1e6ec18f52f07",
+    "web/docs/QRCodeAIScanCodes.md": "3920628431cd556fd36f5dddf1a8dd4cabc0a54bc4725cc1ed6c32ce2f01f521",
     "workflows/scan-mixed-fixture.json": "0a340c1a6e6e792c9c1b64a490644de6c05d273d214128ba941cc424888ae8dc"
   }
 }
