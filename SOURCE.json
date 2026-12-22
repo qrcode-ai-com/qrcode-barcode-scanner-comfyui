@@ -2,27 +2,35 @@
   "schema": "qrscan-comfyui-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "dd0d00f8513377e2393e6a98c5f80abea4ec0437"
+    "revision": "6b8aabc2aee18528993b4e4964c4e1210c2cbd1a"
   },
   "satellite": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui",
   "files": {
-    ".comfyignore": "d571f4af47dca7c18cd52df1214042f6daee2471a0617acf2c43521dea931258",
-    ".github/workflows/publish.yml": "d609c44560e500fb36740611efe283761b5e478371ea6980728e4305c55109ad",
+    ".comfyignore": "2e2ca3e7a3f8f0a6385b501a40e1ce3b7f6e89dc1926ab1848fa7b84b2c6b13d",
+    ".github/workflows/publish.yml": "74dea007295aae96d12b7548c2c5f0fde6bfc9263b04080417e43057112dc3e4",
     ".github/workflows/tests.yml": "7f6a26f4cf17f9cd55c1b563254ebc084ab532da38fa64b20fc98cc0dffa03db",
     ".gitignore": "2099adc7181aa4fdc5b7d708714eb20e71c7aa1b910829d34bd35350f185f087",
+    "CHANGELOG.md": "66e6bcbe3d273118dbf618c883649dc8eaeac464cfd3c3b358d6d3f4368ccf05",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "a580622b8f407d092a2d576a0f63fa51636907c13e35f6748d27ea86cd40b8a8",
+    "README.md": "fe49365c58f0fc87438cf965270429671b00b3dd52b33ad9f04e81cab5d89cd0",
     "__init__.py": "b62ba5a44845d590099b6724819b8c8306143cfeff3f27c687344ad019fcfbb5",
-    "example_workflows/verify-a-product-label.json": "ef58977084a723967e4406707022235619d3acd58e8b46b37ffc1cb7ec73521d",
-    "pyproject.toml": "6781768ff2fbc972d5d84f3d3d65ccb91643f2fdb74cc4c48f9d6d2b9f1bafbc",
-    "qrscan_node.py": "571ab4befa2b5742aacc66f6c30deefe1739468f9fc180c433c5eef590d1566f",
-    "requirements.txt": "1f53403eaea19178a8facc606a7da515042544f2d26da9389ded5271a641c818",
+    "api/scan-mixed-fixture.json": "0a340c1a6e6e792c9c1b64a490644de6c05d273d214128ba941cc424888ae8dc",
+    "example_workflows/check-a-qr-code.jpg": "bcec9b38ff5fd67dd6f9c371f2e11b91c16db363d70fe10c44a5b7ca592657ef",
+    "example_workflows/check-a-qr-code.json": "30a8cfaee4693947424878823580cb5b1c3fe965fb4f94e8ce76166dc4dffb4c",
+    "example_workflows/verify-a-product-label.jpg": "65942659b7f4075aaf6e3b994e4d621ba5ef63dcc8370df6f79830573d9a8f95",
+    "example_workflows/verify-a-product-label.json": "4bde9d1800f56b945db105db2d882c4d9142ff483d207325bb796a27f8474461",
+    "media/check-a-qr-code.png": "49e6739aa9aac52acec22f0a7ffe9e678c9f428f8ddc21b195fe20dcc82fed88",
+    "media/templates.png": "d36d388e3ce7cd658aad21a69450d5f75d266c255a630d5afd18c221c87a3567",
+    "pyproject.toml": "c0321f61d2b02eaceeda1b497fd112cf8d3d6b724c7e3ee5d94ea74ab0c17def",
+    "qrscan_node.py": "b204dfab098db1128c8aa87ec9a93f4fd37dbb07949c042798e03ff15d14e23b",
+    "requirements.txt": "9be9262924080321136877281cfa39d145fbb5ee23e8b1dc7a0c3cf521399c37",
     "tests/conftest.py": "ff226ccf3b1c6e6a6ef8a2a52126426dc499b59b089733b1799180c2bac97309",
     "tests/fixtures/clean/gen_v5_q.png": "1dc399cad19623a145b20251cf1c0da42ea4f54fd79871a4dd796c9554822dd6",
     "tests/fixtures/symbology/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
     "tests/requirements.txt": "fc61536c2a8ee8224561ec0f6fb8acd2fad48512ce1c7334f1fb6c2ca03b9561",
-    "tests/test_node.py": "dd6e23fcf715939b7f33208683c1e807a9bff17863b3ded426e1e6ec18f52f07",
-    "web/docs/QRCodeAIScanCodes.md": "3920628431cd556fd36f5dddf1a8dd4cabc0a54bc4725cc1ed6c32ce2f01f521",
-    "workflows/scan-mixed-fixture.json": "0a340c1a6e6e792c9c1b64a490644de6c05d273d214128ba941cc424888ae8dc"
+    "tests/server_acceptance.py": "664b63aa165b3baf202f77f5e7d585e133f0d2e8deb327cd46eb262935ae9696",
+    "tests/test_node.py": "ef219e323d767b747d497641ece5e3f50a8138e573a50a8299fac3facb868125",
+    "web/docs/QRCodeAIScanCodes.md": "b8be3536c8f76cdb0083680099a51ea28555a7413011d375f4e4d6fbc65814bf",
+    "web/scan-result.js": "7b4687f3919be6e3c4286eae06d095937b857a9c5627bd974c9865facb833b4d"
   }
 }
