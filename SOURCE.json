@@ -2,7 +2,7 @@
   "schema": "qrscan-comfyui-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "86d77fb088d5658ec316c7c0e06f5ad9815f3954"
+    "revision": "163acb71621294628e4d41a5c397e60fbf741f93"
   },
   "satellite": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui",
   "files": {
@@ -12,7 +12,7 @@
     ".gitignore": "2099adc7181aa4fdc5b7d708714eb20e71c7aa1b910829d34bd35350f185f087",
     "CHANGELOG.md": "b71053959204dce42450ed9e1e118a99845209642275345fcd3f5b68f007b25d",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "c405063dae8431b5c149b845180a2cd03f4f76c6b0ff80ec76bce52bd1547b05",
+    "README.md": "ce0db53db0aa54373df22cb2987ed8b72990d1c37fabe95046c3c2eabbdfb747",
     "__init__.py": "b62ba5a44845d590099b6724819b8c8306143cfeff3f27c687344ad019fcfbb5",
     "api/scan-mixed-fixture.json": "0a340c1a6e6e792c9c1b64a490644de6c05d273d214128ba941cc424888ae8dc",
     "example_workflows/check-a-qr-code.jpg": "bcec9b38ff5fd67dd6f9c371f2e11b91c16db363d70fe10c44a5b7ca592657ef",
